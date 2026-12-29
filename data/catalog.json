@@ -1,0 +1,41 @@
+{
+  "models": [
+    {
+      "name": "Ori Swin-YOLO",
+      "architecture": "Full Swin–YOLO",
+      "stage": "Original",
+      "lr": 0.001,
+      "batch": 4,
+      "imgsz": 640,
+      "id": "ff77a98cb75fca769fad",
+      "file": "c0ee43932952c9f97dd4e6ea81dfb8bf.pt",
+      "filename": "best.pt"
+    },
+    {
+      "name": "Reduced-SwinYOLO",
+      "architecture": "Reduced Swin–YOLO",
+      "stage": "Original",
+      "lr": 0.001,
+      "batch": 4,
+      "imgsz": 640,
+      "id": "485901350c9dbfbbb5af",
+      "file": "9b19019ce37220673e5c37c42185251d.pt",
+      "filename": "best.pt"
+    },
+    {
+      "name": "YOLO",
+      "architecture": "YOLOv8m",
+      "stage": "Original",
+      "lr": 0.001,
+      "batch": 4,
+      "imgsz": 640,
+      "id": "68a1c91b0ce7a749267e",
+      "file": "10d7337ee652b10a87411e18ed5707c5.pt",
+      "filename": "best.pt"
+    }
+  ],
+  "thresholds": {
+    "p33": 20.0,
+    "p66": 40.0
+  }
+}
